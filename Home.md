@@ -24,7 +24,8 @@ give you roughly 16 minutes. Important! if your party is not ready after x amoun
 
 ![image](https://github.com/user-attachments/assets/78fa1da1-b98e-4af1-8442-e4395823e127)
 
-PROFILES. 
+# Profiles
+
 You need two seperate profiles for each dungeon. the reason for this is to have different training areas if you enter into upper or lower dungeons.
 You can find two examples here;
 https://github.com/Allurbasearebelongtous/AutoSecretDungeon/blob/main/Brontes_QM.AutoLowerProfile.json
