@@ -50,3 +50,15 @@ Buff spot : This is the safe buffing spot you assign when you enter into the dun
 
 Hunt spot : actual hunting area. for your bards, i suggest where the teleportation port is placed for safety, for the actual clerics, i would try to keep them slightly away from the center so they don't get ranged damage from uniques (especially in the upper dungeon)
 
+ENTRY CONDITION
+you need to make sure there are secret keys in your inventory.
+I suggest that you take the keys either from your storage or from the guild.
+And would not recommend having more than 10 just incase if you end up dying and losing the keys.
+You can modify the bot to take the items from the guild storage or storage as such for example,
+![image](https://github.com/user-attachments/assets/6a9f3581-7064-48c1-ac88-d7d5155f96cc)
+
+please note if you are using guild storage like i do make sure you take more than 1 just incase if your guild is accessed by one of your other chars.
+ 
+
+
+
