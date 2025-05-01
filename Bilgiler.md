@@ -12,9 +12,9 @@ Bu phBot eklentisi, üst ve alt gizli zindanları otomatikleştirmenizi sağlar.
 - upper veya lower dungeon a girme kutusunu işaretleyin.
 - Eğitim alanı (training area) isimlerini ayarlayın. Varsayılan olarak aşağıdaki gibidir. Daha fazla bilgi için aşağıya bakın.
 Eğitim alanları:
- - Gather spot: Ancient History Scholar NPC’sine yakın bekleme noktası.
- - Buffup spot: Zindana girdikten sonra karakterlerin buff alması için olan eğitim alanı.
- - Hunt spot: Asıl avlanma noktası.
+  - Gather spot: Ancient History Scholar NPC’sine yakın bekleme noktası.
+  - Buffup spot: Zindana girdikten sonra karakterlerin buff alması için olan eğitim alanı.
+  - Hunt spot: Asıl avlanma noktası.
 - ilerde tekrar kullanım için kaydet “Save config” butonuna basmayı unutmayın.
 
 # Yönetici ayarları
