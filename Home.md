@@ -8,6 +8,8 @@ This phbot plugin allows you to automate the upper and lower secret dungeons.
 # Guide
 - Set Party Leader to name of the party character you want to use.
 - set the party number for the number of players required before entering into the dungeon.
+- set the max tries. this is used by party leader to check if the party condition is met. each check has 10 second duration so 10 second
+give you roughly 16 minutes. Important! if your party is not ready after x amount of tries, you won't be able to enter into the dungeon even if your party is ready. so make sure that this is large enough for your party to gather.
 - assign the upper dungeon profile and lower dungeon profile names.
 - select either enter upper dungeon or lower dungeon checkbox.
 - Set the training area names. by default these are named as such. for more info please see below.
