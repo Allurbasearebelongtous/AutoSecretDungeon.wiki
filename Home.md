@@ -5,7 +5,7 @@ This phbot plugin allows you to automate the upper and lower secret dungeons.
 ![image](https://github.com/user-attachments/assets/8d6cb300-f108-4099-a6db-c539df4308d6)
 
 
-# GUIDE
+### GUIDE
 - Set Party Leader to name of the party character you want to use.
 - set the party number for the number of players required before entering into the dungeon.
 - assign the upper dungeon profile and lower dungeon profile names.
@@ -17,7 +17,7 @@ This phbot plugin allows you to automate the upper and lower secret dungeons.
 - make sure to press on Save config to ensure everything saved up for future use.
 
 
-# MANAGER SETTINGS
+### MANAGER SETTINGS
 - make sure return on login and start bot on login is selected.
 
 ![image](https://github.com/user-attachments/assets/78fa1da1-b98e-4af1-8442-e4395823e127)
@@ -30,7 +30,7 @@ https://github.com/Allurbasearebelongtous/AutoSecretDungeon/blob/main/Brontes_QM
 
 
 
-# TRAINING AREAS
+### TRAINING AREAS
 
 ![image](https://github.com/user-attachments/assets/f6f85c3f-805a-4a0d-b012-94b591503007) 
 
@@ -50,7 +50,7 @@ Buff spot : This is the safe buffing spot you assign when you enter into the dun
 
 Hunt spot : actual hunting area. for your bards, i suggest where the teleportation port is placed for safety, for the actual clerics, i would try to keep them slightly away from the center so they don't get ranged damage from uniques (especially in the upper dungeon)
 
-# ENTRY CONDITION
+### ENTRY CONDITION
 you need to make sure there are secret keys in your inventory.
 I suggest that you take the keys either from your storage or from the guild.
 And would not recommend having more than 10 just incase if you end up dying and losing the keys.
@@ -59,7 +59,7 @@ You can modify the bot to take the items from the guild storage or storage as su
 
 please note if you are using guild storage like i do make sure you take more than 1 just incase if your guild is accessed by one of your other chars.
  
-# COMPLETION
+### COMPLETION
 There is no clear exit condition right now. if i get a time will have a look better way to exit. Once the dungeon finishes (30 minutes after) game goes back to the game world. the chars than disconnects. This is to ensure that , everything reset back during LOADING stage and resetting the shard fatigue.
 
 
