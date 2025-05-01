@@ -5,29 +5,19 @@ Bu phBot eklentisi, üst ve alt gizli zindanları otomatikleştirmenizi sağlar.
 ![image](https://github.com/user-attachments/assets/8d6cb300-f108-4099-a6db-c539df4308d6)
 
 # Kılavuz
-Party Leader kısmına, partiyi yönetecek karakterin ismini yazın.
-
-Party number kısmına, zindana girmeden önce gerekli olan oyuncu sayısını yazın.
-
-Max tries kısmını ayarlayın. Bu, partinin hazır olup olmadığını kontrol etmek için parti lideri tarafından kullanılır. Her kontrol 10 saniyedir. Örneğin 100, yaklaşık 16 dakikalık süre verir. Önemli! Parti belirtilen denemeler sonrası hâlâ hazır değilse, zindana giremezsiniz. Bu yüzden partinizin toplanmasına yetecek kadar yüksek bir sayı girin.
-
-uppper ve lower dungeon profili adlarını girin.
-
-uopper veya lower dungeon a girme kutusunu işaretleyin.
-
-Eğitim alanı (training area) isimlerini ayarlayın. Varsayılan olarak aşağıdaki gibidir. Daha fazla bilgi için aşağıya bakın.
-
+- Party Leader kısmına, partiyi yönetecek karakterin ismini yazın.
+- Party number kısmına, zindana girmeden önce gerekli olan oyuncu sayısını yazın.
+- Max tries kısmını ayarlayın. Bu, partinin hazır olup olmadığını kontrol etmek için parti lideri tarafından kullanılır. Her kontrol 10 saniyedir. Örneğin 100, yaklaşık 16 dakikalık süre verir. Önemli! Parti belirtilen denemeler sonrası hâlâ hazır değilse, zindana giremezsiniz. Bu yüzden partinizin toplanmasına yetecek kadar yüksek bir sayı girin.
+- upper ve lower dungeon profili adlarını girin.
+- upper veya lower dungeon a girme kutusunu işaretleyin.
+- Eğitim alanı (training area) isimlerini ayarlayın. Varsayılan olarak aşağıdaki gibidir. Daha fazla bilgi için aşağıya bakın.
 Eğitim alanları:
+ - Gather spot: Ancient History Scholar NPC’sine yakın bekleme noktası.
+ - Buffup spot: Zindana girdikten sonra karakterlerin buff alması için olan eğitim alanı.
+ - Hunt spot: Asıl avlanma noktası.
+- ilerde tekrar kullanım için kaydet “Save config” butonuna basmayı unutmayın.
 
-Gather spot: Ancient History Scholar NPC’sine yakın bekleme noktası.
-
-Buffup spot: Zindana girdikten sonra karakterlerin buff alması için olan eğitim alanı.
-
-Hunt spot: Asıl avlanma noktası.
-
-ilerde tekrar kullanım için kaydet “Save config” butonuna basmayı unutmayın.
-
-Yönetici ayarları
+# Yönetici ayarları
 
 “Return on login” ve “Start bot on login” seçeneklerini işaretleyin.
 
