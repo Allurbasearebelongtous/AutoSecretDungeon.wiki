@@ -59,4 +59,4 @@ Benim gibi guild deposu kullanıyorsanız, başka bir karakteriniz tarafından e
 
 # Tamamlanma 
 
-Şu anda net bir çıkış koşulu yok. Zindan bittikten (yaklaşık 30 dakika) sonra karakterler oyun dünyasına döner ve ardından bağlantıyı keser. Bu, oyun yükleme aşamasında her şeyin sıfırlanması ve yorgunluk (fatigue) sisteminin sıfırlanması içindir.
+Şu anda net bir çıkış koşulu yok. Zindan bittikten (yaklaşık 30 dakika) sonra karakterler oyun dünyasına döner ve ardından bağlantıyı keser. Bu, oyun yükleme aşamasında her şeyin sıfırlanması ve (shard fatigue) sisteminin sıfırlanması içindir.
