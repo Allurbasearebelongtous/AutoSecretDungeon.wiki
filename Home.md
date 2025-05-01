@@ -41,8 +41,10 @@ https://github.com/Allurbasearebelongtous/AutoSecretDungeon/blob/main/Brontes_QM
 
 As demonstrated above, you need to make sure the training areas you have in the bot matches to the training areas you have in GUI window of the plugin
 There are 3 training areas that are auto selected by the plugin through out the automation. so these needs to be set correctly to make sure it works.
+
 Gather spot : This is the final coordinate you get on the walk script to NPC.
 It has two purposes. 1 it allows the leader to check the number of players in the area before entering into the dungeon. 2 it contains the script that walks the characters near to the NPC before entering.
+
 You can use the these scripts as example;
 https://github.com/Allurbasearebelongtous/AutoSecretDungeon/blob/main/DwToAncientHistoryScholar.txt
 https://github.com/Allurbasearebelongtous/AutoSecretDungeon/blob/main/SamToAncientHistoryScholar.txt
