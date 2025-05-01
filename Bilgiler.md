@@ -24,7 +24,7 @@ Eğitim alanları:
 ![image](https://github.com/user-attachments/assets/78fa1da1-b98e-4af1-8442-e4395823e127)
 
 # Profiller 
-Her zindan için ayrı profile ihtiyacınız var. Bunun nedeni, farklı eğitim alanlarının ayarlanmasıdır. İki örnek profil burada yer alıyor:
+Her zindan için ayrı profile ihtiyacınız var. Bunun nedeni, farklı eğitim alanlarının ayarlanmasıdır. İki örnek profili burada indirebilirsiniz:
 [Alt Zindan Profili](https://github.com/Allurbasearebelongtous/AutoSecretDungeon/blob/main/Brontes_QM.AutoLowerProfile.json)
 [Üst Zindan Profili](https://github.com/Allurbasearebelongtous/AutoSecretDungeon/blob/main/Brontes_QM.AutoUpperProfile.json)
 
@@ -34,7 +34,7 @@ Her zindan için ayrı profile ihtiyacınız var. Bunun nedeni, farklı eğitim 
 
 ![image](https://github.com/user-attachments/assets/6f543997-7c96-4010-b151-4783b3355b81)
 
-Eğitim alanı ayarları Botta tanımlı olan eğitim alanları ile eklentinin GUI penceresinde tanımlanan alanların eşleştiğinden emin olun.
+Eğitim alanı ayarları Botta tanımlı olan eğitim alanları ile eklentinin GUI penceresinde tanımlanan alanlar ile eşleştiğinden emin olun.
 
 Gather spot: NPC’ye yürüyüş skriptinin son koordinatıdır.
 
@@ -42,7 +42,7 @@ Liderin zindana giriş öncesi partideki oyuncu sayısını kontrol etmesini sa�
 
 NPC’ye yürüme scriptini içerir.
 
-Örnek scriptler:
+Örnek scriptleri burdan indirebilirsiniz:
 
 [DwToAncientHistoryScholar.txt](https://github.com/Allurbasearebelongtous/AutoSecretDungeon/blob/main/DwToAncientHistoryScholar.txt)
 
