@@ -19,6 +19,7 @@ GUIDE
 
 MANAGER SETTINGS
 - make sure return on login and start bot on login is selected.
+
 ![image](https://github.com/user-attachments/assets/78fa1da1-b98e-4af1-8442-e4395823e127)
 
 PROFILES. 
@@ -30,7 +31,9 @@ https://github.com/Allurbasearebelongtous/AutoSecretDungeon/blob/main/Brontes_QM
 
 
 TRAINING AREAS
+
 ![image](https://github.com/user-attachments/assets/f6f85c3f-805a-4a0d-b012-94b591503007) 
+
 ![image](https://github.com/user-attachments/assets/6f543997-7c96-4010-b151-4783b3355b81)
 
 
